@@ -11,7 +11,7 @@ An "abbs tree" is divided into two major sectors, ```base``` and ```extra```.
 
 ### Core
 
-AOSC OS Core is not included in the "abbs tree", instead, it is managed in a different repository [https://github.com/AOSC-Dev/aosc-os-core](aosc-os-core), maintained in a single branch for near-absolute uniform for different ports and branches, or even derivatives of AOSC OS.
+AOSC OS Core is not included in the "abbs tree", instead, it is managed in a different repository [aosc-os-core](https://github.com/AOSC-Dev/aosc-os-core), maintained in a single branch for near-absolute uniform for different ports and branches, or even derivatives of AOSC OS.
 
 ## Sections
 
@@ -23,4 +23,4 @@ In the two major sectors, various sections (yes, sectors are not sections) that 
 
 ### What if my package does not merely fit in any of the sections?
 
-Simply leave a message in the [https://github.com/AOSC-Dev/aosc-os-abbs/issues](Issue) section, and we will talk (like a mafia group).
+Simply leave a message in the [Issue](https://github.com/AOSC-Dev/aosc-os-abbs/issues) section, and we will talk (like a mafia group).
