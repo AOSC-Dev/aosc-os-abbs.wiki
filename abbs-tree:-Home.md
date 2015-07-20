@@ -12,7 +12,10 @@ abbs tree is an utilization of the abbs tool kit - abbs is a service manager for
 
 ### Basic knowledge
 
-// TODO: catalog
+Basic knowledge you would need to know before you even attempt to start getting your tools, if you have never known anything about the "abbs tree", or have never used [http://git-scm.com](Git), please read carefully.
+
+- [What is an "abbs tree"](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/abbs-tree:-basic:-What-is-an-%22abbs-tree%22)
+- [Basic operations, Git development](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/abbs-tree:-basic:-Git-development)
 
 ### New developers
 
