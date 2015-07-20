@@ -10,5 +10,5 @@
 
 When in doubt...
 
-- Read The Fine Manual [http://git-scm.com/doc](here);
+- Read The Fine Manual [http://git-scm.com/doc](here) ;
 - Ask your friends, or at  our IRC channel #anthon ;
