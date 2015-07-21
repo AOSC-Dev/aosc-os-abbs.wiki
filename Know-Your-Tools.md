@@ -1,5 +1,3 @@
-# Know your tools
-
 This page will explain the basic functions of both "abbs" and "autobuild" used in the "abbs tree" development.
 
 ## Autobuild
@@ -21,10 +19,10 @@ PKGDES="Bourne Again SHell"
 
 In this example, there are four essential variables used.
 
-- $PKGNAME defines the name of the package;
-- $PKGSEC defines the section of the package;
-- $PKGDEP defines the dependencies of the package;
-- $PKGDES defines the description of the package;
+- `$PKGNAME` defines the name of the package;
+- `$PKGSEC` defines the section of the package;
+- `$PKGDEP` defines the dependencies of the package;
+- `$PKGDES` defines the description of the package;
 
 The stuff not included in the example are listed below.
 
@@ -39,6 +37,10 @@ The stuff not included in the example are listed below.
 - $ABMK defines extra parameters to pass onto ```make```;
 
 **Boolean based**
+
+Autobuild's *Boolean* is `([TtYy1]|true|yes)` and `([FfNn0]|false|no)`. This is defined in `base::bool($1)`, which is used for reading user input. A stricter Boolean consisting of C-style numerics and lowercase-only `true`, `false`, `yes`, `no` is more recommended.
+
+Note that the internally-used bash C-expr `(( foo ))` boolean and the `base::bool` is diffferent in handling with numerics that are neither `1` nor `0`. The `base` one will return a value 2 which shows ‘wrong format’ (and therefore we got `false`), and the C-expr one will give a more resonable result. So don't use those without luking.
 
 - $ABSHADOW defines whether "shadow build" should be used (building from off the source root);
 - $NOPTYHON{2,3} defines the Python version **NOT** to build against;
@@ -69,7 +71,7 @@ ABBS is a much, much more simple tool to be used on top of Autobuild. With a sim
 
 The spec file includes information about the version, revision, source of the package to be built. A simple ```spec``` file looks like the one below.
 
-```
+```Bas
 VER=4.2.1
 SRCTBL="http://pkg-shadow.alioth.debian.org/releases/shadow-$VER.tar.xz"
 ```
