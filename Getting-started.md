@@ -6,7 +6,7 @@ You would need a copy of AOSC OS to start your development. You may download a c
 
 ```Bash
 # With the download tool of your choice, the following example uses "wget"
-wget http://repo.anthonos.org/os3-releases/01_Beta-2/02_BuildKit/aosc-os-buildkit_dpkg_20150611.tar.xz
+wget http://mirrors.anthonos.org/anthon/os3-releases/aosc-os3-bk-dpkg.tar.xz
 # Let's be root.
 sudo su
 tarballhere="$PWD"
@@ -14,7 +14,7 @@ tarballhere="$PWD"
 mkdir -p /aosc-workspace/os3
 cd /aosc-workspace/os3
 # Unpack the tarball
-tar xf "$tarballhere"/aosc-os-buildkit_dpkg_20150611.tar.xz
+tar xf "$tarballhere"/aosc-os3-bk-dpkg.tar.xz
 # Something important
 cp /etc/resolv.conf ./etc/
 # It's recommended to use systemd-nspawn, here we are running the whole
