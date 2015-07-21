@@ -23,3 +23,5 @@ Our Workflow also involves a lot of Gitting, and this would be mentioned later.
 - [[Offical Tree Workflow]]
 
 ## Specifications
+
+Oh my dear, this is just a repo for building schemes and should not contain any specifications.
