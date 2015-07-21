@@ -20,12 +20,11 @@ Our Workflow also involves a lot of Gitting, and this would be mentioned later.
 
 - [[Getting Started]]
 - [[Know Your Tools]]
-- [[Cooperate]]
+- [[Cooperation]]
 
 ## Experienced developers
 
 - [[Contribution]]
 - [[Work On The Offical Tree]]
-- [[Plant A Tree]
 
 ## Specifications
