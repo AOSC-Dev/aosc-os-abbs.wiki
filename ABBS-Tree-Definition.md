@@ -1,5 +1,3 @@
-# What is an "abbs tree"?
-
 An "abbs tree" is a category-based, tree-mapped catalog for packages that are shipped by AOSC OS developers to the official system release. 
 
 ## Sectors
