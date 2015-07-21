@@ -16,15 +16,10 @@ Please be aware that some abbs features are built on git, and most abbs repos ar
 
 Our Workflow also involves a lot of Gitting, and this would be mentioned later.
 
-## New developers
+## Developers
 
 - [[Getting Started]]
 - [[Know Your Tools]]
-- [[Cooperation]]
-
-## Experienced developers
-
 - [[Contribution]]
-- [[Offical Tree Workflow]]
 
 ## Specifications
