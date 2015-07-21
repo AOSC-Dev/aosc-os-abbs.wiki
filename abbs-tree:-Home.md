@@ -24,5 +24,5 @@ Basic knowledge you would need to know before you even attempt to start getting 
 - [Work with your partners](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/abbs-tree:-newbie:-work-with-your-partners)
 
 ### Experienced developers
-
-// TODO: catalog
+- [Work on the official tree](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/abbs-tree:-dev:-work-on-the-official-tree)
+- [Plant a tree](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/abbs-tree:-dev:-plant-a-tree)
