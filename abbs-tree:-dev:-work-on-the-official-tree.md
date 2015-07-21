@@ -28,3 +28,10 @@ Yes, there are some experienced packagers here, find anyone from the Core Team.
 - Icenowy Zheng \<icenowy@members.fsf.org\>, or @Icenowy on Telegram.
 - Arthur Wang \<arthur200126@gmail.com\>, or @arthur2e5 on Telegram.
 - Tom Bu \<tombu@outlook.com\>, or @azu_nyan on Telegram.
+
+#### Groups to find those people
+
+- "安同开源社区 (AOSC)" on Telegram.
+- #aosc at Freenode.
+
+//TODO: Tox?
