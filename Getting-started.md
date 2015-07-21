@@ -19,7 +19,7 @@ tar xf "$tarballhere"/aosc-os-buildkit_dpkg_20150611.tar.xz
 cp /etc/resolv.conf ./etc/
 # It's recommended to use systemd-nspawn, here we are running the whole
 # init process with -b so we have a nice environment with all the services
-systemd-nspawn -bD .
+systemd-nspawn -bD . # Well, username is root and password is anthon
 # If you want to chroot, do some prepearations
 for i in dev proc sys; do mount --rbind /"$i" "$i"; done
 chroot . /bin/bash -il
