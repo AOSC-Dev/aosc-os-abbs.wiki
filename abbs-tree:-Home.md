@@ -19,7 +19,9 @@ Basic knowledge you would need to know before you even attempt to start getting 
 
 ### New developers
 
-// TODO: catalog
+- [Getting started](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/abbs-tree:-newbie:-getting-started)
+- [Know your tools](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/abbs-tree:-newbie:-know-your-tools)
+- [Work with your partners](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/abbs-tree:-newbie:-work-with-your-partners)
 
 ### Experienced developers
 
