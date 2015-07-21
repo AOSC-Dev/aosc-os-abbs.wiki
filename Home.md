@@ -11,7 +11,10 @@ abbs tree is an utilization of the abbs tool kit - abbs is a service manager for
 Basic knowledge you would need to know before you even attempt to start getting your tools, if you have never known anything about the "abbs tree", or have never used [Git](http://git-scm.com), please read carefully.
 
 - [[Structure]] - Tells you how to look at this weird mixture.
-- [[Git Interaction]] - Tells you to work with certain stupid<sup>*[sic.]*</sup> version control.
+
+Please be aware that some abbs features are built on git, and most abbs repos are also git-managed one. Learning Git well can help you accelerate your process a lot. [Pro Git](http://git-scm.com/book) and [GitHub Help](https://help.github.com) are always your good friends.
+
+Our Workflow also involves a lot of Gitting, and this would be mentioned later.
 
 ## New developers
 
@@ -22,7 +25,7 @@ Basic knowledge you would need to know before you even attempt to start getting 
 ## Experienced developers
 
 - [[Contribution]]
-- [[Dev Work On The Offical Tree]]
-- [[Dev Plant A Tree]
+- [[Work On The Offical Tree]]
+- [[Plant A Tree]
 
 ## Specifications
