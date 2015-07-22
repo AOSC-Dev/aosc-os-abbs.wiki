@@ -28,13 +28,13 @@ The stuff not included in the example are listed below.
 
 **String based**
 
-- $PKGVER defines the package version (not included because abbs spes uses $VER in the spec file to define it);
-- $PKGREL defines the release version, or revision of the package (not included because abbs spes uses $REL in the spec file to define it);
-- $BUILDDEP defines the extra dependencies used in building the package (you should list everything you need, but not including the compiler, or C libraries);
-- $ABTYPE defines the type of building used by Autobuild, [RTFSC for more information](https://github.com/AOSC-Dev/autobuild3/tree/master/build);
-- $AUTOTOOLS_AFTER defines extra parameters to pass to ```./configure```, pre-defined parameters can be found [here](https://github.com/AOSC-Dev/autobuild3/blob/master/etc/autobuild/defaults/offical_builds);
-- $CMAKE_AFTER defines extra parameters to pass to ```cmake```, pre-defined parameters can be found [here](https://github.com/AOSC-Dev/autobuild3/blob/master/etc/autobuild/defaults/offical_builds);
-- $ABMK defines extra parameters to pass onto ```make```;
+- `$PKGVER` defines the package version (not included because abbs spes uses $VER in the spec file to define it);
+- `$PKGREL` defines the release version, or revision of the package (not included because abbs spes uses $REL in the spec file to define it);
+- `$BUILDDEP` defines the extra dependencies used in building the package (you should list everything you need, but not including the compiler, or C libraries);
+- `$ABTYPE` defines the type of building used by Autobuild, [RTFSC for more information](https://github.com/AOSC-Dev/autobuild3/tree/master/build);
+- `$AUTOTOOLS_AFTER` defines extra parameters to pass to ```./configure```, pre-defined parameters can be found [here](https://github.com/AOSC-Dev/autobuild3/blob/master/etc/autobuild/defaults/offical_builds);
+- `$CMAKE_AFTER` defines extra parameters to pass to ```cmake```, pre-defined parameters can be found [here](https://github.com/AOSC-Dev/autobuild3/blob/master/etc/autobuild/defaults/offical_builds);
+- `$ABMK` defines extra parameters to pass onto ```make```;
 
 **Boolean based**
 
@@ -42,13 +42,13 @@ Autobuild's *Boolean* is `([TtYy1]|true|yes)` and `([FfNn0]|false|no)`. This is 
 
 Note that the internally-used bash C-expr `(( foo ))` boolean and the `base::bool` is diffferent in handling with numerics that are neither `1` nor `0`. The `base` one will return a value 2 which shows ‘wrong format’ (and therefore we got `false`), and the C-expr one will give a more resonable result. So don't use those without luking.
 
-- $ABSHADOW defines whether "shadow build" should be used (building from off the source root);
-- $NOPTYHON{2,3} defines the Python version **NOT** to build against;
-- $NOSTATIC defines that whether static objects (.a) should be kept in the package;
-- $NOLIBTOOL defines that whether libtool archives (.la) should be kept in the package;
-- $NOLTO defines that whether LTO (link-time optimization) should be used when building;
-- $ABSTRIP defines that whether ELF files/objects/executable should be stripped when packaging;
-- $USECLANG defines that whether Clang should be used instead of GCC;
+- `$ABSHADOW` defines whether "shadow build" should be used (building from off the source root);
+- `$NOPTYHON{2,3}` defines the Python version **NOT** to build against;
+- `$NOSTATIC` defines that whether static objects (.a) should be kept in the package;
+- `$NOLIBTOOL` defines that whether libtool archives (.la) should be kept in the package;
+- `$NOLTO` defines that whether LTO (link-time optimization) should be used when building;
+- `$ABSTRIP` defines that whether ELF files/objects/executable should be stripped when packaging;
+- `$USECLANG` defines that whether Clang should be used instead of GCC;
 
 #### Other files/directories in autobuild/
 
