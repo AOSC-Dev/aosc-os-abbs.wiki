@@ -13,9 +13,10 @@ We use a (maybe) simplfied version of The **Git Workflow**:
 - The messages should still follow the `module[, module]: changes` syntax, but the 50-72 stuff can be looser. Changes irrevelant to each other should definitely not be in the same commit or even the same working branch.
 - The branching system is still there and quite important, but there are no branches for some versions — we are all going fast. So you will have this:
   - `master` - Well that's master, and people always clone it, so we have to keep it working.
-  - `new/pkgname` - Wow a new package.
-  - `edit/pkgname` - Wow such updates. Don't forget to bump the `REL` version.
-  - `test/pkgname` - Sometimes people give weird PRs so we may test them here.
+  - `dev/new-packages` - Main staging area.
+  - `new/$pkgname` - Wow a new package.
+  - `edit/$pkgname` - Wow such updates. Don't forget to bump the `REL` version.
+  - `test/$pkgname` - Sometimes people give weird PRs so we may test them here.
 
 All merges should undergo the quality control terms, which means that at least it should build on your latest BuildKit. It should also be able to merge sucessfully, so you may want to manually merge from master first.
 
