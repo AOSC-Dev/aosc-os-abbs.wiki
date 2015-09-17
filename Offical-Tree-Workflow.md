@@ -28,7 +28,7 @@ However, you should always keep in mind that you shouldn't be rewriting *our* co
 
 ```Bash
 # git pull --rebase=preserve function
-gpr(){ git pull --rebase=preserve "$@" && return; git rebase --abort; git pull --rebase=false "$@"; }
+gpr(){ git pull --rebase=preserve "$@" || { git rebase --abort; git pull --rebase=false "$@"; }; }
 ```
 
 ## Quality control
