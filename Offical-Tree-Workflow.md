@@ -24,7 +24,7 @@ All merges should undergo the quality control terms, which means that at least i
 
 We want you to keep the tree neat, so we want you to let `git pull` go with `--rebase=preserve`. The `.gitconfig` already provides an example, and you only need to append it to `.git/config`.
 
-However, you should always keep in mind that you shouldn't be rewriting *our* commits even if there are conflicts in rebasing. Just quit what you are doing, and do `git pull --rebase=false`. You can also write a custom function in your shell like:
+However, you should always keep in mind that you shouldn't be rewriting *our* commits even if there are conflicts in rebasing, or you get a force push, and nobody like that. Just quit what you are doing, and do `git pull --rebase=false`. You can also write a custom function in your shell like:
 
 ```Bash
 # git pull --rebase=preserve function
