@@ -20,6 +20,17 @@ We use a (maybe) simplfied version of The **Git Workflow**:
 
 All merges should undergo the quality control terms, which means that at least it should build on your latest BuildKit. It should also be able to merge sucessfully, so you may want to manually merge from master first.
 
+### Merging Hell
+
+We want you to keep the tree neat, so we want you to let `git pull` go with `--rebase=preserve`. The `.gitconfig` already provides an example, and you only need to append it to `.git/config`.
+
+However, you should always keep in mind that you shouldn't be rewriting *our* commits even if there are conflicts in rebasing. Just quit what you are doing, and do `git pull --rebase=false`. You can also write a custom function in your shell like:
+
+```Bash
+# git pull --rebase=preserve function
+gpr(){ git pull --rebase=preserve "$@" || git pull --rebase=false "$@"; }
+```
+
 ## Quality control
 
 There is really no specific rule for quality of the packages, you may simply get your packages in, and **STOP RIGHT THERE**, people from the Core Team will start reading through your changes, and we will handle them properly.
