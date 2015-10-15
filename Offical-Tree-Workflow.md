@@ -14,7 +14,7 @@ We use a (maybe) simplfied version of The **Git Workflow**:
   - The `module` name should be `pkgname`, not the fully-qualified `category/pkgname`.
 - The branching system is still there and quite important, but there are no branches for some versions — we are all going fast. So you will have this:
   - `master` - Well that's master, and people always clone it, so we have to keep it working.
-  - `staging` - Main staging area.
+  - `staging` - Main staging area. main branch for the unstable times, and that's what people actually clone now.
   - `new/$pkgname` - Wow a new package.
   - `edit/$pkgname` - Wow such updates. Don't forget to bump the `REL` version.
   - `test/$pkgname` - Sometimes people give weird PRs so we may test them here.
