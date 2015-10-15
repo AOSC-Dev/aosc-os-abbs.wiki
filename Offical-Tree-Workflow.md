@@ -11,6 +11,7 @@ If you are not a member of [AOSC-Dev](https://github.com/AOSC-Dev), and you woul
 We use a (maybe) simplfied version of The **Git Workflow**:
 
 - The messages should still follow the `module[, module]: changes` syntax, but the 50-72 stuff can be looser. Changes irrevelant to each other should definitely not be in the same commit or even the same working branch.
+  - The `module` name should be `pkgname`, not the fully-qualified `category/pkgname`.
 - The branching system is still there and quite important, but there are no branches for some versions — we are all going fast. So you will have this:
   - `master` - Well that's master, and people always clone it, so we have to keep it working.
   - `dev/new-packages` - Main staging area.
