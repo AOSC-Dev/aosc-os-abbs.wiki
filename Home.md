@@ -22,25 +22,25 @@ Welcome, and here is a brief introduction to AOSC OS packaging using our [Autobu
 ### Autobuild3
 
 - [Introduction](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3)
-- General structure
-	- The "defines" file
-	- Build Types
-		- Build types?
-		- autotools
-		- cmake
-		- waf
-		- plainmake
-		- haskell
-		- perl
-		- python
-		- qtproj
-		- ruby
-	- The "prepare" file
-	- The "patches" directory
-	- The "patch" file
-	- The "build" file
-	- The "beyond" file
-	- The "overrides" directory
+- [Installing and deploying](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#installing-and-deploying)
+- [General structure](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#general-structure)
+	- [The "defines" file](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#the-defines-file)
+	- [Build Types](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#build-types)
+		- [autotools](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#autotools)
+		- [cmake](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#cmake)
+		- [waf](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#waf)
+		- [plainmake](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#build-types)
+		- [haskell](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#build-types)
+		- [perl](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#build-types)
+		- [python](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#python)
+		- [qtproj](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#qtproj)
+		- [ruby](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#build-types)
+	- [The "prepare" file](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#the-prepare-file)
+	- [The "patches" directory](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#the-patches-directory)
+	- [The "patch" file](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#the-patch-file)
+	- [The "build" file](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#the-build-file)
+	- [The "beyond" file](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#the-beyond-file)
+	- [The "overrides" directory](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#the-overrides-directory)
 - Architectural manipulation
 - Quirks
 - Scriptlets
