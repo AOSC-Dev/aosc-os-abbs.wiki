@@ -23,6 +23,7 @@ Welcome, and here is a brief introduction to AOSC OS packaging using our [Autobu
 
 - [Introduction](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3)
 - [Installing and deploying](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#installing-and-deploying)
+- [Initial configurations](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#initial-configurations)
 - [General structure](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#general-structure)
 	- [The "defines" file](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#the-defines-file)
 	- [Build Types](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#build-types)

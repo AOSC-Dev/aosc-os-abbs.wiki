@@ -28,6 +28,18 @@ As a Git checkout or downloaded source, Autobuild3 can be deployed with executin
 
 Autobuild3 is installed at `/usr/lib/autobuild3`, and this directory is known to Autobuild3 (and possibly to you) as `"$AB"`.
 
+### Initial Configurations
+
+It is necessary to create a initial configuration profile for Autobuild3. Stored as a file at `/etc/autobuild/defaults/`. A minimal configuration example is shown below.
+
+```
+ABMPM=dpkg # Main package manager backend.
+ABAPMS=rpm # Additional package manager backend(s).
+MTER="Jeff Bai <jeffbai@aosc.xyz>" # Maintainer info.
+ARCH=amd64 # Current architectures.
+ABINSTALL="dpkg" # Package to be installed after build.
+```
+
 ## General structure
 
 Autobuild3 needs a `autobuild/` directory placed in the source root, which in most cases, is its working directory. For example, when building wget-1.17, one will unpack its source code, get into the `wget-1.17/` directory, and `autobuild/` should be put in the source root.
