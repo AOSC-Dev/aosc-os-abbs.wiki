@@ -6,7 +6,7 @@ Welcome, and here is a brief introduction to AOSC OS packaging using our [Autobu
 
 ## Table of Content
 
-### introduction
+### Introduction
 
 - [Preparing a build environment](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Preparing)
 	- [What is BuildKit?](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Preparing-What-is-BuildKit)
