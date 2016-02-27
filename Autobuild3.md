@@ -165,4 +165,4 @@ Here below is a list of variables available when using the `qtproj` build type.
 
 **QTPROJ_DEF=** expects a string value containing default arguments to be passed to `qmake`, default is defined in `"$AB"/etc/autobuild/ab3_defcfg.sh`.
 
-**QTPROJ_AFTER=** expects a string value containing all extra arguments to be passed to `qmake`, you may override any arguments defined in `$CMAKE_DEF` using this variable.
+**QTPROJ_AFTER=** expects a string value containing all extra arguments to be passed to `qmake`, you may override any arguments defined in `$QTPROJ_DEF` using this variable.
