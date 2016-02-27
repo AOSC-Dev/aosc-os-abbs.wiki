@@ -47,7 +47,7 @@ Welcome, and here is a brief introduction to AOSC OS packaging using our [Autobu
 - [Scriptlets](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3-Scriptlets)
 - [File filters/manipulators](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3-Filters)
 - [Package managers](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3-Package-Managers)
-- Variable dictionary
+- [Contributed scripts](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3-Contributed-Scripts)
 - Tips and tricks
 
 ### ABBS
