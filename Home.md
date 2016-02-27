@@ -62,7 +62,6 @@ Welcome, and here is a brief introduction to AOSC OS packaging using our [Autobu
 - [The AOSC OS tree](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/ABBS-AOSC)
 	- [Rationale](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/ABBS-AOSC#rationale)
 	- [Routines and protocols](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/ABBS-AOSC#routines-and-protocols)
-	- [Contributing](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/ABBS-AOSC#contributing)
 	- [Get in touch](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/ABBS-AOSC#get-in-touch)
 
 ### Errata
