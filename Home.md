@@ -1,29 +1,65 @@
-Welcome to the AOSC-OS-ABBS Tree Wiki!
+# AOSC Cadet Training
 
-For an efficient AOSC OS development experience, it is strongly advised that you finish reading this page, on the work-flow model of abbs tree.
+## Welcome
 
-## Rationale
+Welcome, and here is a brief introduction to AOSC OS packaging using our [Autobuild3](https://github.com/AOSC-Dev/autobuild3) package manager abstraction toolkit, and [ABBS](https://github.com/AOSC-Dev/abbs), or AutoBuild Build Service to maintain Autobuild3 build configurations/manifests in a tree-like manner.
 
-AOSC OS had been using the "Autobuild" tool for system building/development since summer 2013, when :Next project first started. However, simply by using ```autobuild``` will not provide developers with advanced capability for developers to collaborate on package updating, issue reporting, multiple branch development, etc.
+## Table of Content
 
-abbs tree is an utilization of the abbs tool kit - abbs is a service manager for Autobuild. An "abbs tree" provides a tree-like organization for the abbs specs+autobuild-manifest system. By using Git, it is now possible for developers to provide testing branch that includes cutting edge packages that (obviously) needs testing, and for users to report issues in their AOSC OS experience.
+### introduction
 
-## Basics
+- [Preparing a build environment](Preparing.md)
+	- [What is BuildKit?](Preparing-What-is-BuildKit.md)
+	- [Getting BuildKit](Preparing-Getting-BuildKit.md)
+	- [Deploying BuildKit](Preparing-Getting-BuildKit.md#Deploying)
+		- [Chroot](Preparing-Getting-BuildKit.md#Chroot)
+		- [systemd-nspawn](Preparing-Getting-BuildKit.md#systemd-nspawn)
+		- [Docker](Preparing-Getting-BuildKit.md#Docker)
+- [Grab the tools](Preparing-Grab-the-Tools.md)
+	- [Autobuild3](Preparing-Grab-the-Tools.md#Autobuild3)
+	- [ABBS](Preparing-Grab-the-Tools.md#ABBS)
 
-Basic knowledge you would need to know before you even attempt to start getting your tools, if you have never known anything about the "abbs tree", or have never used [Git](http://git-scm.com), please read carefully.
+### Autobuild3
 
-- [[Structure]] - Tells you how to look at this weird mixture.
+- Specifications
+- General structure
+	- The "defines" file
+	- Preparing the source
+	- Building the source
+	- Packaging
+	- Extra notes
+- Build Types
+	- Build types?
+	- autotools
+	- cmake
+	- waf
+	- plainmake
+	- haskell
+	- perl
+	- python
+	- qtproj
+	- ruby
+- Architectural manipulation
+- Quirks
+- Scriptlets
+- File filters/manipulators
+- Package manager
+- Variable dictionary
+- Tips and tricks
 
-Please be aware that some abbs features are built on git, and most abbs repos are also git-managed one. Learning Git well can help you accelerate your process a lot. [Pro Git](http://git-scm.com/book) and [GitHub Help](https://help.github.com) are always your good friends.
+### ABBS
 
-Our Workflow also involves a lot of Gitting, and this would be mentioned later.
+- Trees?
+- Management
+	- Planting a tree
+	- Building from a tree
+	- Maintaining a tree
+- The AOSC OS tree
+	- Rationale
+	- Importance
+	- Routines and protocols
+	- Contributing
+		- Conventions
+		- Regulations
 
-## Development
-
-- [[Getting Started]]
-- [[Know Your Tools]]
-- [[Offical Tree Workflow]]
-
-## Specifications
-
-Oh my dear, this is just a repo for building schemes and should not contain any specifications.
+### Practices
