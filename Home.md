@@ -41,7 +41,7 @@ Welcome, and here is a brief introduction to AOSC OS packaging using our [Autobu
 	- [The "build" file](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#the-build-file)
 	- [The "beyond" file](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#the-beyond-file)
 	- [The "overrides" directory](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3#the-overrides-directory)
-- Architectural manipulation
+- [Architectural manipulation](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3-Architectural-Manipulation)
 - Quirks
 - Scriptlets
 - File filters/manipulators
