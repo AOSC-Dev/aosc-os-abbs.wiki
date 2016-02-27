@@ -90,6 +90,79 @@ Here lists variables that serves as options during build-time that may alter bui
 
 **NOPARALLEL=** expects a binary value (0/1) that decides whether to disable parallel build (equivalent to `ABTHREADS=1`; defaults to 0 or "off").
 
+**MAKE_AFTER=** expects a string value that defines extra arguments to be passed to `make`.
+
 #### Additional variables
 
 Additional variables can be included inside `autobuild/defines` as well, as this file is basically "sourced" by the Unix Shell (Bash in this case).
+
+## Build Types
+
+Autobuild has a set of pre-defined build routine called Build Types, or `$ABTYPE` when expressed in the "autobuild/defines" file.
+
+**ABTYPE=** expects a string value that defines which build type to use. Autobuild3 in most cases can detect the right build type to use. Here below is a list of available build types, in detection fallback order:
+
+- **self:** when a `autobuild/build` file is provided, uses user created `autobuild/build` as build script.
+- **autotools:** generally used for GNU autotools-based source trees, with an available `configure` script in source root, or defined `$configure` script.
+- **cmake:** used for CMake-based source tree, Autobuild3 detects for `CMakeList.txt` in the source trees.
+- waf: used for waf-based source tree, Autobuild3 detects for `waf` file/script in the source trees.
+- **plainmake:** used for source trees with a written `Makefile`, and therefore is able to be built with `make` command.
+- **haskell:** used for standard Haskell Cabal/Hackage source trees, comes with a set of scripts that provides Haskell package management functions like registering and unregistering.
+- **perl:** used for standard CPAN source trees.
+- **python:** used for standard PyPI source trees.
+- **qtproj:** used for Qt projects with `.pro` files in the source trees.
+- **ruby:** used for RubyGems source trees.
+
+Usually it is not necessary to define `$ABTYPE`, Autobuild can detect this variable automatically. However, some source trees, like `kdelibs` comes with both a `configure` script and a `CMakeList.txt` file in its source tree, in this case, Autobuild will choose `autotools` over `cmake` as its build type, while `cmake` is the valid build type for this source tree.
+
+In such cases, define `$ABTYPE` in `autobuild/defines`.
+
+### ABTYPE-specific variables
+
+Here below is a list of variables available for different `$ABTYPE`.
+
+#### autotools
+
+Here below is a list of variables available when using the `autotools` build type.
+
+**RECONF=** expects a binary value (0/1) that decides whether to re-generate the `configure` script, this is useful when changes are made to GNU autotools configuration files, like `configure.ac`.
+
+**AUTOTOOLS_DEF=** expects a string value containing default arguments to be passed to `configure`, default is defined in `"$AB"/etc/autobuild/ab3_defcfg.sh`.
+
+**AUTOTOOLS_AFTER=** expects a string value containing all extra arguments to be passed to `configure`, you may override any arguments defined in `$AUTOTOOLS_DEF` using this variable.
+
+#### cmake
+
+Here below is a list of variables available when using the `cmake` build type.
+
+**CMAKE_DEF=** expects a string value containing default arguments to be passed to `cmake`, default is defined in `"$AB"/etc/autobuild/ab3_defcfg.sh`.
+
+**CMAKE_AFTER=** expects a string value containing all extra arguments to be passed to `cmake`, you may override any arguments defined in `$CMAKE_DEF` using this variable.
+
+#### waf
+
+Here below is a list of variables available when using the `waf` build type.
+
+**WAF_DEF=** expects a string value containing default arguments to be passed to `waf`, default is defined in `"$AB"/etc/autobuild/ab3_defcfg.sh`.
+
+**WAF_AFTER=** expects a string value containing all extra arguments to be passed to `waf`, you may override any arguments defined in `$wAF_DEF` using this variable.
+
+#### python
+
+Here below is a list of variables available when using the `python` build type.
+
+**NOPYTHON2=** expects a binary value (0/1) deciding on whether not to build modules for Python 2.
+
+**NOPYTHON3=** expects a binary value (0/1) deciding on whether not to build modules for Python 3.
+
+Both variables default to 0 or "no", meaning modules will be built for both Python 2 and Python 3.
+
+#### qtproj
+
+Here below is a list of variables available when using the `qtproj` build type.
+
+**QT_SELECT=** is used by `qtchooser` to decide which Qt version to use. (4/5/default) defines to use Qt 4, Qt 5, or default (defined in /etc/xdg/qtchooser/default.conf), respectively.
+
+**QTPROJ_DEF=** expects a string value containing default arguments to be passed to `qmake`, default is defined in `"$AB"/etc/autobuild/ab3_defcfg.sh`.
+
+**QTPROJ_AFTER=** expects a string value containing all extra arguments to be passed to `qmake`, you may override any arguments defined in `$CMAKE_DEF` using this variable.
