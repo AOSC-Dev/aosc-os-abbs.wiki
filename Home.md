@@ -21,24 +21,25 @@ Welcome, and here is a brief introduction to AOSC OS packaging using our [Autobu
 
 ### Autobuild3
 
-- Specifications
+- [Introduction](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3)
 - General structure
 	- The "defines" file
-	- Preparing the source
-	- Building the source
-	- Packaging
-	- Extra notes
-- Build Types
-	- Build types?
-	- autotools
-	- cmake
-	- waf
-	- plainmake
-	- haskell
-	- perl
-	- python
-	- qtproj
-	- ruby
+	- Build Types
+		- Build types?
+		- autotools
+		- cmake
+		- waf
+		- plainmake
+		- haskell
+		- perl
+		- python
+		- qtproj
+		- ruby
+	- The "prepare" file
+	- The "patch" file
+	- The "build" file
+	- The "beyond" file
+	- The "overrides" directory
 - Architectural manipulation
 - Quirks
 - Scriptlets
