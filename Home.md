@@ -36,6 +36,7 @@ Welcome, and here is a brief introduction to AOSC OS packaging using our [Autobu
 		- qtproj
 		- ruby
 	- The "prepare" file
+	- The "patches" directory
 	- The "patch" file
 	- The "build" file
 	- The "beyond" file

@@ -166,3 +166,46 @@ Here below is a list of variables available when using the `qtproj` build type.
 **QTPROJ_DEF=** expects a string value containing default arguments to be passed to `qmake`, default is defined in `"$AB"/etc/autobuild/ab3_defcfg.sh`.
 
 **QTPROJ_AFTER=** expects a string value containing all extra arguments to be passed to `qmake`, you may override any arguments defined in `$QTPROJ_DEF` using this variable.
+
+### The "prepare" file
+
+The `autobuild/prepare` file is sourced as a Bash script, containing packager-defined general preparations before the source will be built. An example is shown below:
+
+```
+cp "$SRCDIR"/autobuild/config "$SRCDIR"/.config
+```
+
+The `autobuild/prepare` file may be sourced repeatedly when re-using a source tree.
+
+### The "patches" directory
+
+The `autobuild/patches/` directory contains all patches to be applied to the source code, with suffixes of `.patch`, or `.diff`. All patches are assumed to be patched with a strip level of 1, or `-p1`. Patches are patched according to the order of filenames.
+
+A `autobuild/patches/series` file may be used to define a custom order to use the patches. This file should only contain filenames of the patches. When this file is found, Autobuild will patch the source code according to the order defined in this file.
+
+### The "patch" file
+
+The `autobuild/patch` file is sourced as a Bash script. This file is useful when patches are not formatted to use a strip level of 1, say `-p2`; or changes to the source code is not presented as a `.patch` or `.diff` file.
+
+When the `autobuild/patch` file is found, Autobuild will **not** use the routine described in the section above, and you will have to put in all `patch` commands necessary.
+
+The `autobuild/patch` file will only be sourced once, a `.patch` file is created in the source root inhibiting repeated source of this file.
+
+Use `autobuild/prepare` if you intend to repeat actions when reusing source trees.
+
+
+### The "build" file
+
+The `autobuild/build` file is sourced as a Bash script. This file is basically used as a build script. When this file is present, `$ABTYPE` will be locked to `self`, unless otherwise specified.
+
+### The "beyond" file
+
+The `autobuild/beyond` file is sourced as a Bash script, and is only useful when using a pre-defined `$ABTYPE` other than `self`. This file contains all post-build actions needed before the final packaging.
+
+### The "overrides" directory
+
+The `autobuild/overrides` directory contains extra files to be shipped with the package, such as `.desktop` files. Files need to be put in their respective directory, like the example below:
+
+```
+autobuild/overrides/usr/share/foo.desktop
+```
