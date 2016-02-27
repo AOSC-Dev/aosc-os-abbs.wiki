@@ -48,7 +48,7 @@ Welcome, and here is a brief introduction to AOSC OS packaging using our [Autobu
 - [File filters/manipulators](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3-Filters)
 - [Package managers](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3-Package-Managers)
 - [Contributed scripts](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3-Contributed-Scripts)
-- Tips and tricks
+- [Tips and tricks](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3-Tips-and-Tricks)
 
 ### ABBS
 
