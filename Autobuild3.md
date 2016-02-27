@@ -62,6 +62,8 @@ Here lists the variables that defines several different dependency relationships
 
 **PKGREP=** expects a string value that defines a list of packages that are replaced/obsoleted by the package, separated with spaces.
 
+**BUILDDEP=** expects a string value that defines a list of packages that are needed to build the package, separated with spaces.
+
 #### Build-time environment
 
 Here lists variables that serves as options during build-time that may alter build results. Some times they are used to workaround FTBFS (fail to build from source, essential vocabulary, Cadet) situations. Workaround-oriented usage of some of the variables listed below will the discussed in the [Tips and Tricks](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3-Tips-and-Tricks) section.
