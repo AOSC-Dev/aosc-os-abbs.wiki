@@ -8,16 +8,16 @@ Welcome, and here is a brief introduction to AOSC OS packaging using our [Autobu
 
 ### introduction
 
-- [Preparing a build environment](Preparing.md)
-	- [What is BuildKit?](Preparing-What-is-BuildKit.md)
-	- [Getting BuildKit](Preparing-Getting-BuildKit.md)
-	- [Deploying BuildKit](Preparing-Getting-BuildKit.md#Deploying)
-		- [Chroot](Preparing-Getting-BuildKit.md#Chroot)
-		- [systemd-nspawn](Preparing-Getting-BuildKit.md#systemd-nspawn)
-		- [Docker](Preparing-Getting-BuildKit.md#Docker)
-- [Grab the tools](Preparing-Grab-the-Tools.md)
-	- [Autobuild3](Preparing-Grab-the-Tools.md#Autobuild3)
-	- [ABBS](Preparing-Grab-the-Tools.md#ABBS)
+- [Preparing a build environment](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Preparing)
+	- [What is BuildKit?](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Preparing-What-is-BuildKit)
+	- [Getting BuildKit](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Preparing-Getting-BuildKit)
+	- [Deploying BuildKit](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Preparing-Getting-BuildKit#deploying)
+		- [Chroot](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Preparing-Getting-BuildKit#chroot)
+		- [systemd-nspawn](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Preparing-Getting-BuildKit.md#systemd-nspawn)
+		- [Docker](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Preparing-Getting-BuildKit.md#docker)
+- [Grab the tools](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Preparing-Grab-the-Tools)
+	- [Autobuild3](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Preparing-Grab-the-Tools#autobuild3)
+	- [ABBS](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Preparing-Grab-the-Tools#abbs)
 
 ### Autobuild3
 

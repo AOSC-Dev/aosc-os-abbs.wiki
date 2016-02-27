@@ -10,4 +10,4 @@ After AOSCC 2015 (Anthon Open Source Community Conference, held yearly), AOSC OS
 
 A static copy of Qemu user mode binary is provided in all non-amd64 BuildKit tarballs, so developers using an amd64 copy of AOSC OS can chroot into the BuildKit (say, BuildKit for ARMv7) directly.
 
-TL;DR. [Get BuildKit](Preparing-Get-BuildKit.md).
+TL;DR. [Get BuildKit](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Preparing-Get-BuildKit).

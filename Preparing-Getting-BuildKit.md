@@ -22,7 +22,7 @@ And you are ready to roll, ignore the "Deploying" section below.
 
 ## Deploying
 
-As discussed in [What is BuildKit?](Preparing-What-is-BuildKit.md), BuildKit is available in different architectures, therefore it is available to be deployed on machines/devices of their respective architectures. However, thanks to the infamous power of Qemu user-mode emulation, it is also possible to run BuildKit from a foreign architecture on AOSC OS AMD64.
+As discussed in [What is BuildKit?](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Preparing-What-is-BuildKit), BuildKit is available in different architectures, therefore it is available to be deployed on machines/devices of their respective architectures. However, thanks to the infamous power of Qemu user-mode emulation, it is also possible to run BuildKit from a foreign architecture on AOSC OS AMD64.
 
 Here below discusses various different ways to deploy BuildKit.
 
@@ -72,4 +72,4 @@ The `systemd-nspawn` method is not available if the BuildKit is of foreign archi
 
 ## All green, Cadet
 
-[Grab the tools](Preparing-Grab-the-Tools.md), and Cadet, your training will be officially started.
+[Grab the tools](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Preparing-Grab-the-Tools), and Cadet, your training will be officially started.

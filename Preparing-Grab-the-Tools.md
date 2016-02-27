@@ -6,7 +6,7 @@ The two basic tools needed when packaging for AOSC OS is Autobuild3 and ABBS (Au
 
 Autobuild3 is a distribution-neutral packaging toolkit, that takes care of everything from preparing the source code, building the source code, and packaging the resulting binaries. Autobuild3 currently supports DPKG and RPM (.specs), and a planned Pacman/Makepkg (PKGBUILD) backend.
 
-More will be discussed in the [Autobuild3](Autobuild3.md) chapter.
+More will be discussed in the [Autobuild3](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3) chapter.
 
 ## ABBS
 
