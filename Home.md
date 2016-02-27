@@ -52,17 +52,19 @@ Welcome, and here is a brief introduction to AOSC OS packaging using our [Autobu
 
 ### ABBS
 
-- Trees?
-- Management
-	- Planting a tree
-	- Building from a tree
-	- Maintaining a tree
-- The AOSC OS tree
-	- Rationale
-	- Importance
-	- Routines and protocols
-	- Contributing
-		- Conventions
-		- Regulations
+- [Introduction](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/ABBS)
+	- [Getting ABBS](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/ABBS#getting-abbs)
+- [Trees?](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/ABBS-Tree)
+- [Management](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/ABBS-Tree#management)
+	- [Planting a tree](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/ABBS-Tree#planting-a-tree)
+	- [Building from a tree](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/ABBS-Tree#building-from-a-tree)
+	- [Maintaining a tree](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/ABBS-Tree#maintaining-a-tree)
+- [The AOSC OS tree](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/ABBS-AOSC)
+	- [Rationale](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/ABBS-AOSC#rationale)
+	- [Routines and protocols](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/ABBS-AOSC#routines-and-protocols)
+	- [Contributing](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/ABBS-AOSC#contributing)
+	- [Get in touch](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/ABBS-AOSC#get-in-touch)
 
-### Practices
+### Errata
+
+Found an error in this documentation? Suggestions? Requesting clarifications? Create an issue at the [aosc-os-abbs](https://github.com/AOSC-Dev/aosc-os-abbs) repository.
