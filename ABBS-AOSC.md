@@ -46,6 +46,8 @@ Description of commit should include whether the commit consists of:
 - A release version bump;
 - An import from the repository;
 
+All commits/PRs must be pushed to `staging` first, any commit/PRs pointing directly at `master` will be discarded or disregarded.
+
 ## Get in touch
 
 The AOSC OS tree is open for participation, and it is easy to gain your permission to push to the repository. Get in touch with us at our IRC channel #aosc.
