@@ -48,6 +48,12 @@ Description of commit should include whether the commit consists of:
 
 All commits/PRs must be pushed to `staging` first, any commit/PRs pointing directly at `master` will be discarded or disregarded.
 
+#### What happens next?
+
+Due to limitations of our package submission routine (should be addressed and resolved at AOSCC 2016), all committed changes will be built and uploaded by [Mingcong (Jeff) Bai](https://github.com/MingcongBai).
+
+Nudge him at the IRC channel #aosc (freenode.net), or create an issue if he didn't get his arse moving in two days' time.
+
 ## Get in touch
 
 The AOSC OS tree is open for participation, and it is easy to gain your permission to push to the repository. Get in touch with us at our IRC channel #aosc.
