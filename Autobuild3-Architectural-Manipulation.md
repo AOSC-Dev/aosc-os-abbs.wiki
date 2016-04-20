@@ -45,7 +45,7 @@ The `defines` file in architecture sub-directories are sourced **after** the com
 
 ## Using Shell declarations
 
-For packagers that prefer not to use the sub-directories, simple Shell syntaxes may be used as well. Architectures are declared by Autobuild3 according to the packager's configurations in `/etc/autobuild/defaults`, in the `$ARCH` variable.
+For packagers that prefer not to use the sub-directories, simple Shell syntaxes may be used as well. Architectures are declared by Autobuild3 according to the packager's configurations in `/etc/autobuild/defaults`, in the `$ARCH` variable (we endorse, in fact, we require for all AOSC official trees to use `${CROSS:-$ARCH}` for cross compiling support).
 
 So a example `autobuild/defines` file may be presented like below, using the example from the "Using architecture sub-directories" section above.
 
@@ -55,7 +55,9 @@ PKGVER=1.2.2
 PKGSEC=libs
 PKGDEP="gcc-runtime"
 BUILDDEP="graphviz"
-[ "$ARCH" = "mipsel" ] && BUILDDEP=""
-[ "$ARCH" = "amd64" ] && BUILDDEP+=" doxygen"
+[ "${CROSS:-$ARCH}" = "mipsel" ] && BUILDDEP=""
+[[ "${CROSS:-$ARCH}" = *64* ]] && BUILDDEP+=" doxygen"
 PKGDES="Example victim"
 ```
+
+Note that when using glob matching, you would need to use double bracket, and there should not be quotes around the glob declaration (just general Bash syntax requirement, bring your own book).
