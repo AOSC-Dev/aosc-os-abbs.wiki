@@ -1,4 +1,4 @@
-# Autobuild3
+M# Autobuild3
 
 Autobuild is a distribution packaging toolkit meant to carry out the following functions:
 
@@ -105,6 +105,12 @@ Here lists variables that serves as options during build-time that may alter bui
 **NOPARALLEL=** expects a binary value (0/1) that decides whether to disable parallel build (equivalent to `ABTHREADS=1`; defaults to 0 or "off").
 
 **MAKE_AFTER=** expects a string value that defines extra arguments to be passed to `make`.
+
+#### Data packages
+
+When building data/architecture-neutral packages, you may (should) specify:
+
+**ABHOST=NOARCH** declaring that the package to be built is for "any" architecture ("noarch" in RPM language), therefore can be installed in any given architecture.
 
 #### Additional variables
 
