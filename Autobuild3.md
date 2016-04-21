@@ -1,5 +1,3 @@
-M# Autobuild3
-
 Autobuild is a distribution packaging toolkit meant to carry out the following functions:
 
 - Definition, therefore identification of source code
