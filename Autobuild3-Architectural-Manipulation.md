@@ -49,12 +49,13 @@ For packagers that prefer not to use the sub-directories, simple Shell syntaxes 
 
 So a example `autobuild/defines` file may be presented like below, using the example from the "Using architecture sub-directories" section above.
 
-```
+```bash
 PKGNAME=foo
 PKGVER=1.2.2
 PKGSEC=libs
 PKGDEP="gcc-runtime"
 BUILDDEP="graphviz"
+# TODO: replace with single $ABHOST var.
 [ "${CROSS:-$ARCH}" = "mipsel" ] && BUILDDEP=""
 [[ "${CROSS:-$ARCH}" = *64* ]] && BUILDDEP+=" doxygen"
 PKGDES="Example victim"
