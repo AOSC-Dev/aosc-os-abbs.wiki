@@ -45,7 +45,9 @@ The `defines` file in architecture sub-directories are sourced **after** the com
 
 ## Using Shell declarations
 
-For packagers that prefer not to use the sub-directories, simple Shell syntaxes may be used as well. Architectures are declared by Autobuild3 according to the packager's configurations in `/etc/autobuild/defaults`, in the `$ARCH` variable (we endorse, in fact, we require for all AOSC official trees to use `${CROSS:-$ARCH}` for cross compiling support).
+For packagers that prefer not to use the sub-directories, simple Shell syntaxes may be used as well. Architectures are declared by Autobuild3 according to the packager's configurations in `/etc/autobuild/defaults`, in the `$ARCH` variable.
+
+In cross-compiling an extra variable called `$CROSS` will be defined, and that variable will in turn be the architecture you are building for. So something like `${CROSS:-$ARCH}` gives the architecture being built for. In the (very near) future we will get rid of all these bullshit and use `$ABHOST` to denote the architecture on which the package runs on, and `$ABBUILD` to denote which architecture we are currently on.
 
 So a example `autobuild/defines` file may be presented like below, using the example from the "Using architecture sub-directories" section above.
 
