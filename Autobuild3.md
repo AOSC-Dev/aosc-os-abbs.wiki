@@ -96,6 +96,8 @@ Here lists variables that serves as options during build-time that may alter bui
 
 **ABSHADOW=** expects a binary value (0/1) that decides whether to perform a "shadow build", or building the source from a separate directory (outside the source root), some sources likes it, some not so much (Defaults to 1 or "on").
 
+**ABCONFIGHACK=** expects a binary value (0/1) that decides whether to copy/update config.guess and config.sub, allowing some older programs to build on newer architectures like AArch64/ARMv8 (arm64).
+
 **ABCLEAN=** expects a binary value (0/1) that decides whether to perform cleaning before a repeated build (removing packaging root, build directory, source root; defaults to 1 or "on").
 
 **ABTHREADS=** expects a positive integer that defines the threads to be used when building (used by make; defaults to `$(nproc) + 1`, or number of processor cores plus one).
