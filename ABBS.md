@@ -25,3 +25,11 @@ ln -sv ../lib/abbs/abbs-build /usr/bin/abbs-build
 ```
 
 ABBS is now installed at `/usr/lib/abbs`, recognized by `abbs-build` as the `"$ABBS"` directory. Currently, ABBS is only capable of managing a single repository, stored at `"$ABBS"/repo`.
+
+### Extra Notes on the "$ABBS" variable
+
+The `"$ABBS"` variable can be set either with your `.bashrc` file (with a variable declaration), or with a configuration file at `/etc/abbs/prefix`, which contains the prefix path for ABBS (used by BuildKit). It is recommended that you declare it at your `.bashrc`, which could make your life way easier - with an example command below (replace /usr/lib/abbs with your true configuration scenario).
+
+```bash
+echo ABBS=/usr/lib/abbs >> ~/.bashrc
+```

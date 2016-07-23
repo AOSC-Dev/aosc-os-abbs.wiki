@@ -41,7 +41,7 @@ As usual, you will clone the [aosc-os-abbs](https://github.com/AOSC-Dev/aosc-os-
 git clone https://github.com/AOSC-Dev/aosc-os-abbs "$ABBS"/repo
 ```
 
-And you are good to go.
+Where `"$ABBS"` stands for the directory you have set up for ABBS, please refer back to the [ABBS Introduction](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/ABBS) chapter. And you are good to go.
 
 ### When committing / submitting a PR
 
