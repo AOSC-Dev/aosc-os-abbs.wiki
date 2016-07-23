@@ -33,6 +33,16 @@ There are two branches in the repository, the `staging` branch and the `master` 
 - The `staging` branch contains to-second updates to the tree, where changes were only built but **not tested** of their usabilities. Security updates are also first pushed to this branch.
 - The `master` branch contains **built**, and **tested** packages and changes to the packages. Changes must be merged to this branch from `staging` **before** packages are pushed to the community repository - therefore available to AOSC OS users.
 
+### Grabbing the tree
+
+As usual, you will clone the [aosc-os-abbs](https://github.com/AOSC-Dev/aosc-os-abbs) repository with the command below:
+
+```bash
+git clone https://github.com/AOSC-Dev/aosc-os-abbs "$ABBS"/repo
+```
+
+And you are good to go.
+
 ### When committing / submitting a PR
 
 Contributors are expected to use the following format for their commit messages.
