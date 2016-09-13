@@ -28,7 +28,7 @@ Autobuild3 is installed at `/usr/lib/autobuild3`, and this directory is known to
 
 ### Initial Configurations
 
-It is necessary to create a initial configuration profile for Autobuild3. Stored as a file at `/etc/autobuild/defaults/`. A minimal configuration example is shown below.
+It is necessary to create a initial configuration profile for Autobuild3. Stored as a file at `/etc/autobuild/ab3cfg.sh`. A minimal configuration example is shown below.
 
 ```sh
 ABMPM=dpkg # Main package manager backend.
@@ -37,6 +37,8 @@ MTER="Jeff Bai <jeffbai@aosc.xyz>" # Maintainer info.
 ABBUILD=amd64 # Architecture of the current machine.
 ABINSTALL="dpkg" # Package to be installed after build.
 ```
+
+Remove extra or duplicate lines of configuration where appropriate.
 
 ## General structure
 
