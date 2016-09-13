@@ -62,7 +62,11 @@ For AOSC OS, you will need to install `qemu-user-static` before you chroot.
 
 As controversial as it is, `systemd-nspawn` is probably a much easier way to enter BuildKit. Simply enter the command below if the distribution you are using supports `systemd` and comes with `systemd-nspawn`.
 
-`systemd-nspawn -b -D /buildkit`
+```
+systemd-nspawn -b -D /buildkit
+#  -D --directory=PATH       Root directory for the container
+#  -b --boot                 Boot up full system (i.e. invoke init)
+```
 
 And you are good to go.
 
