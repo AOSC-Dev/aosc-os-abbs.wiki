@@ -57,9 +57,18 @@ PKGVER=1.2.2
 PKGSEC=libs
 PKGDEP="gcc-runtime"
 BUILDDEP="graphviz"
-# TODO: replace with single $ABHOST var.
-[ "${CROSS:-$ARCH}" = "mipsel" ] && BUILDDEP=""
-[[ "${CROSS:-$ARCH}" = *64* ]] && BUILDDEP+=" doxygen"
+
+if [[ "${CROSS:-$ARCH}" = "mipsel" ]]; then
+    BUILDDEP=""
+fi
+if [[ "${CROSS:-$ARCH}" = *64* ]]; then
+    BUILDDEP+=" doxygen"
+fi
+
+# The following format is not recommended, as defines may
+# return 1 when condition(s) is not met.
+# [[ "${CROSS:-$ARCH}" = *64* ]] && BUILDDEP+=" doxygen"
+
 PKGDES="Example victim"
 ```
 
