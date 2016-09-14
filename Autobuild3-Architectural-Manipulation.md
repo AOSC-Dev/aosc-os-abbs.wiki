@@ -6,7 +6,7 @@ This section discusses multiple ways one may use Autobuild3 to write build confi
 
 ## Using architecture sub-directories
 
-Autobuild3 defines all supported architectures in `"$AB"/arch/`, scripts like `mipsel.sh` is definitions for the `mipsel` architecture. An `autobuild/` directory with special configurations for `mipsel` may be presented like below.
+Autobuild3 defines all supported architectures in `"$AB"/arch/` (where `"$AB"` is the path at which Autobuild3 is deployed, defaults to /usr/lib/autobuild3), scripts like `mipsel.sh` is definitions for the `mipsel` architecture. An `autobuild/` directory with special configurations for `mipsel` may be presented like below.
 
 ```
 $ find `autobuild/`
