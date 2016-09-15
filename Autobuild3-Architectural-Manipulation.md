@@ -40,7 +40,7 @@ Or if the packager would want `doxygen` as an extra build dependency on `mipsel`
 BUILDDEP+=" doxygen"
 ```
 
-The `defines` file in architecture sub-directories are sourced **after** the common `defines`. Other files in architecture sub-directories will **replace** the common files if found; The `overrides` and `patches` directories in the architecture sub-directories will **merge** with the common directories.
+The `defines` file in architecture sub-directories are sourced **after** the common `defines`. Other files in architecture sub-directories will **replace** the common files if found; Autobuild3 will use the `overrides` directory in the architecture sub-directories **instead** of the common directory; The `patches` directory in the architecture sub-directories is **not in use**.
 
 
 ## Using Shell declarations
