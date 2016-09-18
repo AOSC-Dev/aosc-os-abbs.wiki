@@ -137,7 +137,8 @@ Autobuild has a set of pre-defined build routine called Build Types, or `$ABTYPE
 - **qtproj:** used for Qt projects with `.pro` files in the source trees.
 - **ruby:** used for RubyGems source trees.
 
-Pre-defined scripts of these build types may be found [here](https://github.com/AOSC-Dev/autobuild3/tree/master/build).
+
+Pre-defined scripts of these build types may be found [here](https://github.com/AOSC-Dev/autobuild3/tree/master/build). You may find that they are all prefixed with numbers - prefixes with smaller numbers are of higher priority when detecting for build types. More explained in the example below.
 
 Usually it is not necessary to define `$ABTYPE`, Autobuild can detect this variable automatically. However, some source trees, like `kdelibs` comes with both a `configure` script and a `CMakeList.txt` file in its source tree, in this case, Autobuild will choose `autotools` over `cmake` as its build type, while `cmake` is the valid build type for this source tree.
 
