@@ -98,7 +98,7 @@ Here lists variables that serves as options during build-time that may alter bui
 
 **USECLANG=** expects a binary value (0/1) that decides whether to use Clang (part of LLVM) for the build (Defaults to 0 or "off").
 
-**ABSHADOW=** expects a binary value (0/1) that decides whether to perform a "shadow build", or building the source from a separate directory (outside the source root), some sources likes it, some not so much (Defaults to 1 or "on").
+**ABSHADOW=** expects a binary value (0/1) that decides whether to perform a "shadow build", or building the source from a separate directory (outside the source root), some sources likes it, some not so much (Defaults to 1 or "on"). Note: when "shadow build" is specified, Autobuild3 will create a `build` directory at source root, change directory into the directory, and invoke build commands in relation to the location of the source root (for example, `../configure` opposed to `./configure` when not doing a "shadow build").
 
 **ABCONFIGHACK=** expects a binary value (0/1) that decides whether to copy/update config.guess and config.sub, allowing some older programs to build on newer architectures like AArch64/ARMv8 (arm64).
 
