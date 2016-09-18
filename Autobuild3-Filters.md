@@ -10,7 +10,9 @@ Currently, Autobuild3 supports the following filters:
 - **mancompress**: filter for compressing man pages found in the packaging root.
 - **perl_local**: filter to remove `perllocal.pod` file found in the packaging root.
 
-Behavior of individual filters can be configured.
+These filters are enabled by default, and are always called when packaging. In the case of `perl_local`, it is not sensible to build Perl packages without this filter - as all CPAN packages contain perllocal.sh in the vendor/site directory, which will result in file conflict with >1 CPAN packages packaged and installed.
+
+Behavior of some filters can be configured.
 
 ## "elf" filter options
 
