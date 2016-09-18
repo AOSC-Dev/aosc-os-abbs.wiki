@@ -233,3 +233,7 @@ The `autobuild/overrides` directory contains extra files to be shipped with the 
 ```
 autobuild/overrides/usr/share/foo.desktop
 ```
+
+## Invoking Autobuild3
+
+To start building a package using Autobuild3, put the `autobuild/` directory containing all the necessary configurations to the source root of the package you would like to build - and simply type in the `autobuild` command to start building.
