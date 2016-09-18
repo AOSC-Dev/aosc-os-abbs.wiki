@@ -18,6 +18,8 @@ make
 make install DESTDIR="$PKGDIR"
 ```
 
+Note: `"$PKGDIR"` is Autobuild3's internal definition for "packaging directory", which is usually `abdist` in the source root.
+
 While the `plainmake` build type would not be able to run the `./bootstrap` command for you. No worries, put that command in your `autobuild/prepare` file.
 
 ```
