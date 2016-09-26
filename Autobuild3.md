@@ -244,6 +244,20 @@ The `autobuild/overrides` directory contains extra files to be shipped with the 
 autobuild/overrides/usr/share/foo.desktop
 ```
 
+### The "pax" file
+
+The `autobuild/pax` file specifies post-installation operations to enable certain flags on libraries and executables for compatibility with PaX/Grsecurity kernels.
+
+Syntax is shown as follows:
+
+```
+abpaxctl <flags> <executable, library, or directory>
+abpaxctl <flags> <executable, library, or directory>
+...
+```
+
+For more information regarding this configuration file, you might want to read about `paxctl-ng` from the [Gentoo Wiki](https://wiki.gentoo.org/wiki/Hardened/PaX_Quickstart#paxctl-ng).
+
 ## Invoking Autobuild3
 
 To start building a package using Autobuild3, put the `autobuild/` directory containing all the necessary configurations to the source root of the package you would like to build - and simply type in the `autobuild` command at the source root to start building.
