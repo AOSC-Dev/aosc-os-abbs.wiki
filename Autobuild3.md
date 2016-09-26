@@ -94,7 +94,7 @@ Here lists variables that serves as options during build-time that may alter bui
 
 **AB_FLAGS_RRO=** expects a binary value (0/1) that switches linker flags needed to link executables and shared objects with **full** read-only relocations, contributing to a hardened binary build (Defaults to 1 or "on").
 
-**NOLTO=** expects a binary value (0/1) that switches compiler and linker flags needed to disable/prevent LTO (Link Time Optimization) during build time (Defaults to 1 "on").
+**NOLTO=** expects a binary value (0/1) that switches compiler and linker flags needed to disable/prevent LTO (Link Time Optimization) during build time (Defaults to 0 or "off" on amd64 - enabling LTO by default, and 1 or "off" on all other architectures).
 
 ##### Clang specific configurations
 
