@@ -66,7 +66,7 @@ Here lists the variables that defines several different dependency relationships
 
 **PKGDEP=** expects a string value that defines a list of dependencies of the package, separated with spaces.
 
-**PKGRECOM=** expects a string value that defines a list of recommended (soft dependencies) packages that enhances the functionality of the package, separated with spaces, just like `PKGDEP`.
+**PKGRECOM=** expects a string value that defines a list of recommended (soft dependencies) packages that enhances the functionality of the package, separated with spaces, just like `$PKGDEP`.
 
 **PKGBREAK=** expects a string value that defines a list of packages that will be broken (ABI breakage, dependency breakage) by the package or one of its updates, separated with spaces.
 
@@ -82,9 +82,9 @@ Here lists the variables that defines several different dependency relationships
 
 Here lists variables that serves as options during build-time that may alter build results. Some times they are used to workaround FTBFS (fail to build from source, essential vocabulary, Cadet) situations. Workaround-oriented usage of some of the variables listed below will the discussed in the [Tips and Tricks](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3-Tips-and-Tricks) section.
 
-**AB_FLAGS_PIE=** expects a binary value (0/1) that switches compiler and linker flags needed to build PIE (Position Independent Executables), contributing to a hardened binary build (Defaults to 1 or "on").
+##### Common/GCC configurations
 
-**AB_FLAGS_PIC=** expects a binary value (0/1) that switches compiler and linker flags needed to build PIC (Position Independent Code) for both executables and shared objects, contributing to a hardened binary build (Defaults to 1 or "on").
+**AB_FLAGS_SPECS=** expects a binary value (0/1) that switches the use of compiler and linker specs on/off for use of hardening (Position Independent Code and Executables). This flag replaces the original `AB_FLAGS_PIE` and `AB_FLAGS_PIC` flags found in Core ~4 (Defaults to 1 or "on").
 
 **AB_FLAGS_SSP=** expects a binary value (0/1) that switches compiler flags needed to enable/disable stack smash protection for shared objects and executables, contributing to a hardened binary build (Defaults to 1 or "on").
 
@@ -96,7 +96,15 @@ Here lists variables that serves as options during build-time that may alter bui
 
 **NOLTO=** expects a binary value (0/1) that switches compiler and linker flags needed to disable/prevent LTO (Link Time Optimization) during build time (Defaults to 1 "on").
 
+##### Clang specific configurations
+
 **USECLANG=** expects a binary value (0/1) that decides whether to use Clang (part of LLVM) for the build (Defaults to 0 or "off").
+
+*Note: `AB_FLAGS_PIC` and `AB_FLAGS_PIE` are moved as Clang-specific configurations in the Core 4 compatibility update, as Clang does not support compiler specs for toggling PIE and PIC automatically.*
+
+**AB_FLAGS_PIE=** expects a binary value (0/1) that switches compiler and linker flags needed to build PIE (Position Independent Executables), contributing to a hardened binary build (Defaults to 1 or "on").
+
+**AB_FLAGS_PIC=** expects a binary value (0/1) that switches compiler and linker flags needed to build PIC (Position Independent Code) for both executables and shared objects, contributing to a hardened binary build (Defaults to 1 or "on").
 
 **ABSHADOW=** expects a binary value (0/1) that decides whether to perform a "shadow build", or building the source from a separate directory (outside the source root), some sources likes it, some not so much (Defaults to 1 or "on"). Note: when "shadow build" is specified, Autobuild3 will create a `build` directory at source root, change directory into the directory, and invoke build commands in relation to the location of the source root (for example, `../configure` opposed to `./configure` when not doing a "shadow build").
 
