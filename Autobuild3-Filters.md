@@ -8,9 +8,13 @@ Currently, Autobuild3 supports the following filters:
 - **info_dir**: filter to remove `/usr/share/info/dir` in the packaging root.
 - **lib_archives**: filter to remove all libtools archive files, or `.la` in the packaging root.
 - **mancompress**: filter for compressing man pages found in the packaging root.
-- **perl_local**: filter to remove `perllocal.pod` file found in the packaging root.
+- **perl**: filter for removing `perllocal.pod` and `.packlist` files from the packaging root.
 
-These filters are enabled by default, and are always called when packaging. In the case of `perl_local`, it is not sensible to build Perl packages without this filter - as all CPAN packages contain perllocal.sh in the vendor/site directory, which will result in file conflict with >1 CPAN packages packaged and installed.
+The following filter is now deprecated as a part of the Core 4 compatibility update:
+
+~~- **perl_local**: filter to remove `perllocal.pod` file found in the packaging root.~~
+
+These filters are enabled by default, and are always called when packaging. In the case of `perl`, it is not sensible to build Perl packages without this filter - as all CPAN packages contain perllocal.sh in the vendor/site directory, which will result in file conflict with >1 CPAN packages packaged and installed.
 
 Behavior of some filters can be configured.
 
