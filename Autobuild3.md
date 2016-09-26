@@ -217,6 +217,10 @@ The `autobuild/prepare` file may be sourced repeatedly when re-using a source tr
 
 The `autobuild/patches/` directory contains all patches to be applied to the source code, with suffixes of `.patch`, or `.diff`. All patches are assumed to be patched with a strip level of 1, or `-p1`. Patches are patched according to the order of filenames.
 
+As a part of the Core 4 compatibility update, a new syntactic sugar is added that:
+
+Any patch files ending with `.patch.$ARCH` or `.diff.$ARCH` will only be applied to the specified `$ARCH`, saving some time writing `autobuild/patch` files with "if-else" statements.
+
 A `autobuild/patches/series` file may be used to define a custom order to use the patches. This file should only contain filenames of the patches. When this file is found, Autobuild will patch the source code according to the order defined in this file.
 
 ### The "patch" file
