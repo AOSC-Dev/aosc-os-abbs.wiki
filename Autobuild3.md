@@ -84,6 +84,8 @@ Here lists variables that serves as options during build-time that may alter bui
 
 ##### Common/GCC configurations
 
+**AB_FLAGS_O3** expects a binary value (0/1) that switches the default compiler optimization level between `-O2` and `-O3`. This is mainly used for building AOSC OS Core, as most core libraries are performance sensitive (Eefaults to 0 or "off").
+
 **AB_FLAGS_SPECS=** expects a binary value (0/1) that switches the use of compiler and linker specs on/off for use of hardening (Position Independent Code and Executables). This flag replaces the original `AB_FLAGS_PIE` and `AB_FLAGS_PIC` flags found in Core ~4 (Defaults to 1 or "on").
 
 **AB_FLAGS_SSP=** expects a binary value (0/1) that switches compiler flags needed to enable/disable stack smash protection for shared objects and executables, contributing to a hardened binary build (Defaults to 1 or "on").
