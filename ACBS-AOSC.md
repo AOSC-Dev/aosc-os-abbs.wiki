@@ -88,5 +88,5 @@ directly at `master` will be discarded with hard reset.
 ## Get in touch
 
 The AOSC OS tree is open for participation, and it is easy to gain your
-permission to push to the repository. Get in touch with us at our IRC channel
-#aosc.
+permission to push to the repository. Get in touch with us at our IRC
+channel #aosc.
