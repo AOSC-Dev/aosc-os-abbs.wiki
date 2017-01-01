@@ -17,7 +17,8 @@ Welcome, and here is a brief introduction to AOSC OS packaging using our [Autobu
 		- [Docker](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Preparing-Getting-BuildKit#docker)
 - [Grab the tools](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Preparing-Grab-the-Tools)
 	- [Autobuild3](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Preparing-Grab-the-Tools#autobuild3)
-	- [ABBS](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Preparing-Grab-the-Tools#abbs)
+	- [ACBS](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Preparing-Grab-the-Tools#acbs)
+	- [ABBS](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Preparing-Grab-the-Tools#abbs) (Deprecated)
 
 ### Autobuild3
 
@@ -50,7 +51,19 @@ Welcome, and here is a brief introduction to AOSC OS packaging using our [Autobu
 - [Contributed scripts](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3-Contributed-Scripts)
 - [Tips and tricks](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3-Tips-and-Tricks)
 
-### ABBS
+### ACBS
+- Introduction
+	- Getting ACBS
+- Management
+	- Planting a tree
+	- Maintaining a tree
+	- Planting a forest
+- The AOSC OS tree
+	- Rationale
+	- Routines and protocols
+	- Get in touch
+
+### ABBS (Deprecated)
 
 - [Introduction](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/ABBS)
 	- [Getting ABBS](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/ABBS#getting-abbs)
