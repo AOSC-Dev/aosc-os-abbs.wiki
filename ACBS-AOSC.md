@@ -23,7 +23,7 @@ architectural ports.
 
 ## Routines and protocols
 
-Unlike an ABBS tree one may plant for their own packages, the AOSC OS tree is
+Unlike an ACBS tree one may plant for their own packages, the AOSC OS tree is
 the key of maintaining AOSC OS to ensure that:
 
 - Packages are up to date and ready for users of AOSC to use.
@@ -60,13 +60,14 @@ As usual, you will clone the
 command below:
 
 ```bash
-git clone https://github.com/AOSC-Dev/aosc-os-abbs "$ABBS"/repo
+git clone https://github.com/AOSC-Dev/aosc-os-abbs
 ```
+And record the tree into ACBS's "forest" configuration:
 
-Where `"$ABBS"` stands for the directory you have set up for ABBS, please refer
-back to the
-[ABBS Introduction](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/ABBS) chapter.
-And you are good to go.
+```ini
+[aosc-os]
+location = /path/to/aosc-os-abbs
+```
 
 ### When committing / submitting a PR
 
