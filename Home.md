@@ -4,7 +4,7 @@
 
 Welcome, and here is a brief introduction to AOSC OS packaging using our
 [Autobuild3](https://github.com/AOSC-Dev/autobuild3) package manager abstraction
-toolkit, and [ABBS](https://github.com/AOSC-Dev/abbs), or AutoBuild Build
+toolkit, and [ACBS](https://github.com/AOSC-Dev/acbs), or Autobuild CI Build
 Service to maintain Autobuild3 build configurations/manifests in a tree-like
 manner.
 
