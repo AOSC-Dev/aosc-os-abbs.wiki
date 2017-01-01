@@ -2,7 +2,11 @@
 
 ## Welcome
 
-Welcome, and here is a brief introduction to AOSC OS packaging using our [Autobuild3](https://github.com/AOSC-Dev/autobuild3) package manager abstraction toolkit, and [ABBS](https://github.com/AOSC-Dev/abbs), or AutoBuild Build Service to maintain Autobuild3 build configurations/manifests in a tree-like manner.
+Welcome, and here is a brief introduction to AOSC OS packaging using our
+[Autobuild3](https://github.com/AOSC-Dev/autobuild3) package manager abstraction
+toolkit, and [ABBS](https://github.com/AOSC-Dev/abbs), or AutoBuild Build
+Service to maintain Autobuild3 build configurations/manifests in a tree-like
+manner.
 
 ## Table of Content
 
@@ -79,4 +83,6 @@ Welcome, and here is a brief introduction to AOSC OS packaging using our [Autobu
 
 ### Errata
 
-Found an error in this documentation? Suggestions? Requesting clarifications? Create an issue at the [aosc-os-abbs](https://github.com/AOSC-Dev/aosc-os-abbs) repository.
+Found an error in this documentation? Suggestions? Requesting clarifications?
+Create an issue at the [aosc-os-abbs](https://github.com/AOSC-Dev/aosc-os-abbs)
+repository.

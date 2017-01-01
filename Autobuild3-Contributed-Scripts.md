@@ -1,6 +1,7 @@
 # Contributed scripts
 
-Various contributed helper scripts are provided with Autobuild3, and here below is a brief description of all the scripts currently available.
+Various contributed helper scripts are provided with Autobuild3, and here below
+is a brief description of all the scripts currently available.
 
 ## autobuild-2to3
 
@@ -12,6 +13,8 @@ Used outside of `autobuild/` directory.
 
 ## autobuild-aoscarchive
 
-Arranges built packages, along with an archive of autobuild configurations into the standard AOSC repository format. This is used as the default archiving backend.
+Arranges built packages, along with an archive of autobuild configurations into
+the standard AOSC repository format. This is used as the default archiving
+backend.
 
 Usage: set `ABARCHIVE=autobuild-aosc-archive` in `autobuild/defines`.
