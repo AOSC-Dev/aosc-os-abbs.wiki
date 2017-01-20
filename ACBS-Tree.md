@@ -63,9 +63,10 @@ and source information of the package.
 ```
 VER=1.5.2
 SRCTBL="https://github.com/atom/atom/archive/v1.5.2.tar.gz"
+CHKSUM="sha256::1143189accbb7dc09fb045e739eb5ba41f6a7563da89baa62d785b70da53798b"
 ```
 
-`SRCTBL` defines the "source tarball" of the package. Other kinds of source are
+`SRCTBL` defines the "source tarball" of the package. We also strongly recommend specifying `CHKSUM="<hash-algorithm>::<checksum>"` to verify downloaded tarballs. Other kinds of source are
 also supported:
 
 - Git checkouts
