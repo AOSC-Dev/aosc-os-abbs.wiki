@@ -52,7 +52,7 @@ shown below.
 
 ```sh
 ABMPM=dpkg # Main package manager backend.
-ABAPMS=rpm # Additional package manager backend(s).
+ABAPMS= # Additional package manager backend(s), e.g. rpm.
 MTER="Jeff Bai <jeffbai@aosc.xyz>" # Maintainer info.
 ABBUILD=amd64 # Architecture of the current machine.
 ABINSTALL="dpkg" # Package to be installed after build.
