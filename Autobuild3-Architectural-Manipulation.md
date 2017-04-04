@@ -67,7 +67,7 @@ In cross-compiling an extra variable called `$CROSS` will be defined, and that
 variable will in turn be the architecture you are building for. So something
 like `${CROSS:-$ARCH}` gives the architecture being built for.
 
-So a example `autobuild/defines` file may be presented like below, using the
+So an example `autobuild/defines` file may be presented like below, using the
 example from the "Using architecture sub-directories" section above.
 
 ```bash
