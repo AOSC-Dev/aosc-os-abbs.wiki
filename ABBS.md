@@ -1,7 +1,7 @@
 # Introduction
 
 ABBS, or AutoBuild Build Service is an upper structure of Autobuild3, intended
-to provide a way to maintain Autobuild configurations/mainfests in a tree-like
+to provide a way to maintain Autobuild configurations/manifests in a tree-like
 manner.
 
 ABBS was first created in concern of future maintenance of AOSC OS and

@@ -140,7 +140,7 @@ section.
 
 **AB_FLAGS_O3** expects a binary value (0/1) that switches the default compiler
 optimization level between `-O2` and `-O3`. This is mainly used for building
-AOSC OS Core, as most core libraries are performance sensitive (Eefaults to 0
+AOSC OS Core, as most core libraries are performance sensitive (Defaults to 0
 or "off").
 
 **AB_FLAGS_SPECS=** expects a binary value (0/1) that switches the use of

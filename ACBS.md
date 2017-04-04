@@ -1,7 +1,7 @@
 # Introduction
 
 ACBS, like its old and tired counterpart, is an upper structure of Autobuild3,
-intended to provide a way to maintain Autobuild configurations/mainfests in a
+intended to provide a way to maintain Autobuild configurations/manifests in a
 tree-like manner.
 
 ACBS was first created with an intent to extend upon ABBS and improve its sorry

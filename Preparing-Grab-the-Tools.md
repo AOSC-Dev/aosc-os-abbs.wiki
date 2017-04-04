@@ -19,7 +19,7 @@ ACBS is a set of tree management utilities - replacing ABBS with enhanced
 functionalities - for managing large amount of Autobuild configurations and
 manifests. Similar to ABBS, originally the default and now deprecated, ACBS
 behaves just like ABBS - ACBS uses `spec` file to define package versions and
-source code locations (tarballs, binaries, Git/SVN/BZR/Mecurial checkouts,
+source code locations (tarballs, binaries, Git/SVN/BZR/Mercurial checkouts,
 etc.).
 
 ACBS provides a way for AOSC OS, and other Linux distributions to build and
@@ -30,10 +30,10 @@ manage third-party software packages.
 **Note: ABBS is deprecated as the default tree management frontend effective
 January 1st, 2017.**
 
-~~*ABBS is an upper strcture of Autobuild3, providing a way to manage Autobuild3
+~~*ABBS is an upper structure of Autobuild3, providing a way to manage Autobuild3
 packaging configurations and manifests in a tree-like manner. ABBS uses spec
 file to define package versions and source code locations (tarballs, binaries,
-Git/SVN/BZR/Mecurial checkouts, etc.).*~~
+Git/SVN/BZR/Mercurial checkouts, etc.).*~~
 
 ~~*ABBS provides a way for AOSC OS, and other Linux distributions to build and
 manage third-party software packages.*~~
