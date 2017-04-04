@@ -15,7 +15,7 @@ scripts in another word) using various pre-designed build routines, named
 
 Autobuild3 is a successor to the original
 [Autobuild](https://github.com/AOSC-Dev/autobuild) used back in 2013 when AOSC
-OS was initially rebooted as a independent Linux distribution. Unlike Autobuild
+OS was initially rebooted as an independent Linux distribution. Unlike Autobuild
 being a distribution specific and single backend toolkit, Autobuild3 is
 distribution neutral and supports various backends:
 
@@ -46,7 +46,7 @@ Autobuild3 (and possibly to you) as `"$AB"`.
 
 ### Initial Configurations
 
-It is necessary to create a initial configuration profile for Autobuild3. Stored
+It is necessary to create an initial configuration profile for Autobuild3. Stored
 as a file at `/etc/autobuild/ab3cfg.sh`. A minimal configuration example is
 shown below.
 
