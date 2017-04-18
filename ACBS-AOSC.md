@@ -85,6 +85,16 @@ Description of commit should include whether the commit consists of:
 All commits/PRs must be pushed to `staging` first, any commit/PRs pointing
 directly at `master` will be discarded with hard reset.
 
+### Update your system
+
+Before you build any package from the tree - especially those to be pushed
+to the community repository - please update your system with the following
+command as `root`...
+
+```
+apt full-upgrade
+```
+
 ## Get in touch
 
 The AOSC OS tree is open for participation, and it is easy to gain your
