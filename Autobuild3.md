@@ -86,6 +86,9 @@ built (an underscore must not be used as part of the name string). *
 **PKGVER=** expects a string value that defines the version of the package to be
 built (an underscore must not be used as part of the version string). *
 
+**PKGREL=** expects an integer value that defines the revisionn of the package to
+be built. *
+
 **PKGSEC=** expects a string value that defines the category/section that the
 package belongs in, all canonical section names are defined in
 `"$AB"/sets/section`. A QA (quality assurance) warning will be emitted by
