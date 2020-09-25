@@ -243,17 +243,23 @@ list of available build types, in detection fallback order:
   available `configure` script in source root, or defined `$configure` script.
 - **cmake:** used for CMake-based source tree, Autobuild3 detects for
   `CMakeList.txt` in the source trees.
-- waf: used for waf-based source tree, Autobuild3 detects for `waf` file/script
+- **meson:** used for Meson-based source tree, Autobuild3 detects for `meson.build`
+  in the source trees.
+- **waf:** used for waf-based source tree, Autobuild3 detects for `waf` file/script
   in the source trees.
 - **plainmake:** used for source trees with a written `Makefile`, and therefore
   is able to be built with `make` command.
+- **gomod:** used for standard Go source trees, Autobuild3 detects for both `go.mod`
+  and `go.sum` in the source trees.
 - **haskell:** used for standard Haskell Cabal/Hackage source trees, comes with
   a set of scripts that provides Haskell package management functions like
   registering and unregistering.
 - **perl:** used for standard CPAN source trees.
 - **python:** used for standard PyPI source trees.
+- **rust:** used for standard Rust source trees.
 - **qtproj:** used for Qt projects with `.pro` files in the source trees.
 - **ruby:** used for RubyGems source trees.
+- **npm:** used for standard npm source trees.
 
 Pre-defined scripts of these build types may be found
 [here](https://github.com/AOSC-Dev/autobuild3/tree/master/build). You may find
